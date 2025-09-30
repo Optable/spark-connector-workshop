@@ -1,0 +1,73 @@
+{
+  "encoding": "UTF-8",
+  "lineTerminator": "LF",
+  "recordLength": 40,
+  "files": [
+    "data/positional_data_01.txt",
+    "data/positional_data_02.txt",
+    "data/positional_data_03.txt",
+    "data/positional_data_04.txt",
+    "data/positional_data_05.txt"
+  ],
+  "fields": [
+    {
+      "name": "id",
+      "type": "numeric",
+      "start": 1,
+      "end": 6,
+      "length": 6,
+      "alignment": "right",
+      "padChar": "0",
+      "description": "6-digit zero-padded identifier"
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "start": 7,
+      "end": 16,
+      "length": 10,
+      "alignment": "left",
+      "padChar": " ",
+      "description": "Person name, uppercase, left-justified"
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "start": 17,
+      "end": 19,
+      "length": 3,
+      "alignment": "left",
+      "padChar": " ",
+      "description": "ISO 3166-1 alpha-3 country code"
+    },
+    {
+      "name": "amount",
+      "type": "decimal",
+      "start": 20,
+      "end": 26,
+      "length": 7,
+      "alignment": "right",
+      "padChar": "0",
+      "description": "7-digit amount with implied 2 decimal places"
+    },
+    {
+      "name": "date",
+      "type": "date",
+      "start": 27,
+      "end": 34,
+      "length": 8,
+      "description": "UTC date"
+    },
+    {
+      "name": "reserved",
+      "type": "string",
+      "start": 35,
+      "end": 40,
+      "length": 6,
+      "alignment": "left",
+      "padChar": " ",
+      "description": "Reserved padding"
+    }
+  ],
+  "notes": "All records are fixed-width 40 chars. Trailing spaces are significant. Example lines are included in the data files."
+}
